@@ -14,7 +14,7 @@ Este repositório apresenta o desenvolvimento de uma **calculadora em Java** uti
 
 ## Código Original
 
-
+![Código Original](image-1.png)
 
 ## Código Refatorado
 
